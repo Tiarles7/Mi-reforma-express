@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Contacto | Mi Reforma Express</title>
+    <meta name="description" content="Contacta con Mi Reforma Express para solicitar información o presupuesto de reforma en Madrid por teléfono, WhatsApp o formulario.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" aria-label="Inicio">
+                <img src="assets/images/logo-mi-reforma-express-claro-optimized.png" alt="Mi Reforma Express" class="logo__mark logo-auto" width="720" height="483" data-logo-theme="dark" data-logo-light="assets/images/logoPbranco.png" data-logo-dark="assets/images/logo-mi-reforma-express-claro-optimized.png">
+            </a>
+
+            <nav class="nav" id="navMenu" aria-label="Navegación principal">
+                <button class="nav__close" id="navClose" type="button" aria-label="Cerrar menú">&times;</button>
+                <a href="index.html" class="nav__link">Inicio</a>
+                <a href="servicios.html" class="nav__link">Servicios</a>
+                <a href="proyectos.html" class="nav__link">Proyectos</a>
+                <a href="sobre-nosotros.html" class="nav__link">Sobre Nosotros</a>
+                <a href="contacto.html" class="nav__link is-active nav__link--mobile-cta btn btn--primary">Contacto</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="contacto.html" class="btn btn--outline-header btn--sm">Contacto</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <main>
+        <!-- HERO -->
+        <section class="section section--dark">
+            <div class="container" style="padding: 8rem 0 6rem;">
+                <div class="reveal">
+                    <h1 class="hero__title" style="color: white;">Hablemos de tu proyecto</h1>
+                    <p class="hero__desc" style="color: var(--color-gray-400); max-width: 600px;">
+                        Contáctanos hoy y descubre cómo podemos transformar tu visión en realidad. Respuesta garantizada en menos de 2 horas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO FORM -->
+        <section class="section section--light">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- INFO -->
+                    <div class="contact-info reveal">
+                        <header class="section-header section-header--left">
+                            <span class="section-header__eyebrow">Información</span>
+                            <h2 class="section-header__title">Ponte en contacto</h2>
+                        </header>
+
+                        <div class="contact-schedule" style="margin-bottom: 2rem;">
+                            <h3 style="font-size: 1rem; color: var(--color-dark); margin-bottom: 0.75rem; font-weight: 600;">Horario de atención</h3>
+                            <ul style="list-style: none;">
+                                <li style="padding: 0.75rem 0; color: var(--color-gray-600); border-bottom: 1px solid var(--color-gray-200); display: flex; justify-content: space-between;">
+                                    <span>Lunes a Viernes</span>
+                                    <strong style="color: var(--color-primary);">09:00 - 17:00</strong>
+                                </li>
+                                <li style="padding: 0.75rem 0; color: var(--color-gray-600);">
+                                    <span>Sábado</span> - Previa cita
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="contact-location" style="margin-bottom: 2rem;">
+                            <h3 style="font-size: 1rem; color: var(--color-dark); margin-bottom: 0.75rem; font-weight: 600;">Ubicación</h3>
+                            <p style="color: var(--color-gray-600);">Montecarmelo, Madrid 28050</p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="font-size: 1rem; color: var(--color-dark); margin-bottom: 1rem; font-weight: 600;">Contacto directo</h3>
+                            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                                <a href="tel:+34667699682" class="btn btn--primary btn--sm" style="width: 100%; justify-content: center;">
+                                    <img src="assets/icons/phone.svg" alt="" class="icon" width="16" height="16">
+                                    Llamar ahora
+                                </a>
+                                <a href="https://api.whatsapp.com/send?phone=34667699682&text=Hola%2C%20quisiera%20obtener%20informaci%C3%B3n%20sobre%20una%20reforma" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm" style="width: 100%; justify-content: center;">
+                                    <img src="assets/icons/whatsapp.svg" alt="" class="icon" width="16" height="16">
+                                    Enviar WhatsApp
+                                </a>
+                            </div>
+                        </div>
+
+                        <div style="background: var(--color-light-bg); padding: 1.5rem; border-radius: 8px;">
+                            <p style="font-size: 0.875rem; color: var(--color-gray-600); margin: 0;">
+                                <strong style="color: var(--color-dark);">Respuesta garantizada</strong><br>
+                                Nos comprometemos a responder todas las consultas en menos de 2 horas durante horario laboral.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FORMULARIO -->
+                    <div class="contact-form-wrap reveal reveal--delay">
+                        <h3 class="contact-form__title">Solicita tu presupuesto</h3>
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre completo *</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Ej. Juan Pérez" required autocomplete="name">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Teléfono *</label>
+                                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="Ej. 600 000 000" required autocomplete="tel">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Correo electrónico</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="Ej. juan@correo.com" autocomplete="email">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service" class="form-label">Tipo de proyecto</label>
+                                <select id="service" name="service" class="form-input form-select">
+                                    <option value="integral">Reforma integral</option>
+                                    <option value="baño">Reforma de baño</option>
+                                    <option value="cocina">Reforma de cocina</option>
+                                    <option value="diseño">Diseño personalizado</option>
+                                    <option value="acabados">Acabados y revestimientos</option>
+                                    <option value="otro">Otro proyecto</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Describe tu proyecto</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="Cuéntanos sobre tu proyecto, presupuesto aproximado, plazos..."></textarea>
+                            </div>
+
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <label for="privacy">Acepto ser contactado por Mi Reforma Express en relación con mi solicitud.</label>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--full" style="font-size: 1rem; padding: 1rem;">Enviar solicitud por WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-header__eyebrow">Dudas frecuentes</span>
+                    <h2 class="section-header__title">Preguntas sobre contacto</h2>
+                </header>
+
+                <div class="faq-list reveal">
+                    <details class="faq-item">
+                        <summary class="faq-item__question">¿Cuál es el tiempo de respuesta?</summary>
+                        <div class="faq-item__answer">
+                            <p>Garantizamos respuesta en menos de 2 horas durante horario laboral. Puedes contactarnos vía WhatsApp, teléfono o formulario.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__question">¿Realizan presupuestos sin compromiso?</summary>
+                        <div class="faq-item__answer">
+                            <p>Sí. Realizamos una valoración inicial sin coste ni compromiso. Después enviaremos presupuesto desglosado con 3D incluido.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__question">¿Trabajan en toda Madrid?</summary>
+                        <div class="faq-item__answer">
+                            <p>Sí, trabajamos en toda la Comunidad de Madrid. Nos desplazamos para visitas, mediciones y cualquier proyecto que confíes a nuestro equipo.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__question">¿Qué información necesitan para un presupuesto?</summary>
+                        <div class="faq-item__answer">
+                            <p>Nos interesa conocer: tipo de proyecto, metros cuadrados aproximados, materiales preferidos, presupuesto estimado y plazos. Haremos una visita para mayor precisión.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo logo--footer" aria-label="Inicio">
+                        <img src="assets/images/logo-mi-reforma-express-claro-optimized.png" alt="Mi Reforma Express" class="logo__mark logo-auto" width="720" height="483" data-logo-theme="dark" data-logo-light="assets/images/logoPbranco.png" data-logo-dark="assets/images/logo-mi-reforma-express-claro-optimized.png">
+                    </a>
+                    <p>Mi Reforma Express. Especialistas en reformas y construcción en Madrid con atención profesional en cada proyecto.</p>
+                    <div class="footer__socials">
+                        <a href="https://www.instagram.com/mireformaexpress?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Mi Reforma Express"><img src="assets/icons/instagram.svg" alt="" width="20" height="20" aria-hidden="true"></a>
+                    </div>
+                </div>
+
+                <nav class="footer__nav">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="/servicios.html">Reformas Integrales</a></li>
+                        <li><a href="/servicios.html">Diseño Personalizado</a></li>
+                        <li><a href="/servicios.html">Acabados Premium</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__nav">
+                    <h3>Empresa</h3>
+                    <ul>
+                        <li><a href="/sobre-nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="/proyectos.html">Proyectos</a></li>
+                        <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__contact">
+                    <h3>Contacto</h3>
+                    <a href="tel:+34667699682" class="btn btn--primary btn--sm" style="width: 100%; margin-bottom: 0.5rem;">
+                        <img src="assets/icons/phone.svg" alt="" width="16" height="16">
+                        Llamar
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=34667699682" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm" style="width: 100%;">
+                        <img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Mi Reforma Express. Todos los derechos reservados.</p>
+                <div class="footer__legal">
+                    <a href="/aviso-legal.html">Aviso legal</a>
+                    <a href="/privacidad.html">Privacidad</a>
+                    <a href="/cookies.html">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

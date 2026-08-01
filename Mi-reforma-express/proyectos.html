@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Proyectos | Mi Reforma Express</title>
+    <meta name="description" content="Galería de proyectos de reforma de Mi Reforma Express en Madrid: reformas integrales, acabados y diseño de interiores.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" aria-label="Inicio">
+                <img src="assets/images/logo-mi-reforma-express-claro-optimized.png" alt="Mi Reforma Express" class="logo__mark logo-auto" width="720" height="483" data-logo-theme="dark" data-logo-light="assets/images/logoPbranco.png" data-logo-dark="assets/images/logo-mi-reforma-express-claro-optimized.png">
+            </a>
+
+            <nav class="nav" id="navMenu" aria-label="Navegación principal">
+                <button class="nav__close" id="navClose" type="button" aria-label="Cerrar menú">&times;</button>
+
+                <a href="index.html" class="nav__link">Inicio</a>
+                <a href="servicios.html" class="nav__link">Servicios</a>
+                <a href="proyectos.html" class="nav__link is-active">Proyectos</a>
+                <a href="sobre-nosotros.html" class="nav__link">Sobre Nosotros</a>
+                <a href="contacto.html" class="nav__link nav__link--mobile-cta btn btn--primary">Contacto</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="contacto.html" class="btn btn--outline-header btn--sm">Contacto</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+
+
+    <main>
+        <!-- HERO -->
+        <section class="section section--dark">
+            <div class="container page-hero">
+                <div class="reveal">
+                    <h1 class="hero__title" style="color: white;">Nuestras obras maestras</h1>
+                    <p class="hero__desc" style="color: var(--color-gray-400); max-width: 600px;">
+                        Galería de proyectos premium completados. Cada obra es una expresión de excelencia y dedicación.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="section projects-gallery-section">
+            <div class="container">
+                <header class="section-header section-header--center reveal">
+                    <span class="section-header__eyebrow">Galería</span>
+                    <h2 class="section-header__title">Proyectos seleccionados</h2>
+                    <p class="section-header__desc">Una muestra visual de reformas residenciales pensadas con criterio, materiales cuidados y una ejecución orientada al detalle.</p>
+                </header>
+
+                <div class="projects-gallery">
+                    <article class="project-showcase-card reveal">
+                        <div class="project-showcase-card__media">
+                            <img src="assets/images/project-reforma-integral-vivienda-moderna.webp" alt="Vivienda moderna reformada" class="project-showcase-card__image" width="760" height="520" loading="lazy">
+                        </div>
+                        <div class="project-showcase-card__content">
+                            <span class="project-showcase-card__label">Reforma Integral</span>
+                            <h3 class="project-showcase-card__title">Reforma Integral - Vivienda Moderna</h3>
+                            <p class="project-showcase-card__desc">Renovación completa de una vivienda con distribución actualizada, acabados cálidos y una estética limpia.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-showcase-card reveal reveal--delay">
+                        <div class="project-showcase-card__media">
+                            <img src="assets/images/project-cocina-premium.webp" alt="Cocina premium moderna" class="project-showcase-card__image" width="760" height="520" loading="lazy">
+                        </div>
+                        <div class="project-showcase-card__content">
+                            <span class="project-showcase-card__label">Cocina</span>
+                            <h3 class="project-showcase-card__title">Cocina Premium</h3>
+                            <p class="project-showcase-card__desc">Cocina contemporánea con materiales de calidad, iluminación integrada y soluciones funcionales.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-showcase-card reveal reveal--delay-2">
+                        <div class="project-showcase-card__media">
+                            <img src="assets/images/project-bano-diseno.webp" alt="Baño sofisticado de alto estándar" class="project-showcase-card__image" width="760" height="520" loading="lazy">
+                        </div>
+                        <div class="project-showcase-card__content">
+                            <span class="project-showcase-card__label">Baño</span>
+                            <h3 class="project-showcase-card__title">Baño de Diseño</h3>
+                            <p class="project-showcase-card__desc">Baño renovado con sensación de amplitud, acabados sobrios y una composición funcional.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-showcase-card reveal reveal--delay-3">
+                        <div class="project-showcase-card__media">
+                            <img src="assets/images/project-transformacion-interior.webp" alt="Transformación de interior con planificación y diseño" class="project-showcase-card__image" width="760" height="520" loading="lazy">
+                        </div>
+                        <div class="project-showcase-card__content">
+                            <span class="project-showcase-card__label">Interiorismo</span>
+                            <h3 class="project-showcase-card__title">Transformación de Interior</h3>
+                            <p class="project-showcase-card__desc">Proyecto de interior con planificación visual, equilibrio de materiales y una propuesta adaptada al cliente.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESO PROYECTO -->
+        <section class="section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-header__eyebrow">De la idea a la realidad</span>
+                    <h2 class="section-header__title">Cómo realizamos tus proyectos</h2>
+                </header>
+
+                <ol class="process-steps">
+                    <li class="process-step reveal">
+                        <span class="process-step__num">01</span>
+                        <h3 class="process-step__title">Inspiración</h3>
+                        <p class="process-step__desc">Entender tu visión y necesidades específicas</p>
+                    </li>
+                    <li class="process-step reveal reveal--delay">
+                        <span class="process-step__num">02</span>
+                        <h3 class="process-step__title">Diseño 3D</h3>
+                        <p class="process-step__desc">Renderizado profesional y propuestas personalizadas</p>
+                    </li>
+                    <li class="process-step reveal reveal--delay-2">
+                        <span class="process-step__num">03</span>
+                        <h3 class="process-step__title">Ejecución</h3>
+                        <p class="process-step__desc">Obra con máximos estándares de calidad</p>
+                    </li>
+                    <li class="process-step reveal reveal--delay-3">
+                        <span class="process-step__num">04</span>
+                        <h3 class="process-step__title">Perfección</h3>
+                        <p class="process-step__desc">Entrega con garantía y satisfacción total</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- TESTIMONIOS -->
+        <section class="section section--light">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-header__eyebrow">Opiniones de clientes</span>
+                    <h2 class="section-header__title">Lo que dicen nuestros clientes</h2>
+                </header>
+
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial reveal">
+                        <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="testimonial__text">"El diseño fue muy cuidado y práctico. Se ocuparon de cada detalle con una profesionalidad impecable."</p>
+                        <footer class="testimonial__author">
+                            <img src="assets/images/testimonios/avatar-marta-espejo.webp" alt="Retrato ilustrativo de Marta Ruiz" class="testimonial__avatar" width="48" height="48" loading="lazy">
+                            <div>
+                                <cite>Marta Ruiz</cite>
+                                <span>Madrid</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="testimonial reveal reveal--delay">
+                        <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="testimonial__text">"Reformaron la vivienda con seriedad y mucho gusto. El resultado transmite calidad en cada rincón."</p>
+                        <footer class="testimonial__author">
+                            <img src="assets/images/testimonios/avatar-alvaro-urbano.webp" alt="Retrato ilustrativo de Álvaro Serrano" class="testimonial__avatar" width="48" height="48" loading="lazy">
+                            <div>
+                                <cite>Álvaro Serrano</cite>
+                                <span>Madrid</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="testimonial reveal reveal--delay-2">
+                        <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p class="testimonial__text">"Todo el proceso fue sencillo y transparente. Recomendaría el equipo por trato, limpieza y acabados."</p>
+                        <footer class="testimonial__author">
+                            <img src="assets/images/testimonios/avatar-sofia-cafe.webp" alt="Retrato ilustrativo de Sofía Navarro" class="testimonial__avatar" width="48" height="48" loading="lazy">
+                            <div>
+                                <cite>Sofía Navarro</cite>
+                                <span>Madrid</span>
+                            </div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="logo logo--footer" aria-label="Inicio">
+                        <img src="assets/images/logo-mi-reforma-express-claro-optimized.png" alt="Mi Reforma Express" class="logo__mark logo-auto" width="720" height="483" data-logo-theme="dark" data-logo-light="assets/images/logoPbranco.png" data-logo-dark="assets/images/logo-mi-reforma-express-claro-optimized.png">
+                    </a>
+                    <p>Mi Reforma Express. Especialistas en reformas y construcción en Madrid con atención profesional en cada proyecto.</p>
+                    <div class="footer__socials">
+                        <a href="https://www.instagram.com/mireformaexpress?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Mi Reforma Express"><img src="assets/icons/instagram.svg" alt="" width="20" height="20" aria-hidden="true"></a>
+                    </div>
+                </div>
+
+                <nav class="footer__nav">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="/servicios.html">Reformas Integrales</a></li>
+                        <li><a href="/servicios.html">Diseño Personalizado</a></li>
+                        <li><a href="/servicios.html">Acabados Premium</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__nav">
+                    <h3>Empresa</h3>
+                    <ul>
+                        <li><a href="/sobre-nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="/proyectos.html">Proyectos</a></li>
+                        <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__contact">
+                    <h3>Contacto</h3>
+                    <a href="tel:+34667699682" class="btn btn--primary btn--sm" style="width: 100%; margin-bottom: 0.5rem;">
+                        <img src="assets/icons/phone.svg" alt="" width="16" height="16">
+                        Llamar
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=34667699682" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm" style="width: 100%;">
+                        <img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Mi Reforma Express. Todos los derechos reservados.</p>
+                <div class="footer__legal">
+                    <a href="/aviso-legal.html">Aviso legal</a>
+                    <a href="/privacidad.html">Privacidad</a>
+                    <a href="/cookies.html">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

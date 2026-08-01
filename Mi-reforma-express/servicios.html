@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Servicios | Mi Reforma Express</title>
+    <meta name="description" content="Servicios de Mi Reforma Express: reformas integrales, cocinas, baños, diseño personalizado, acabados y mantenimiento en Madrid.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo" aria-label="Inicio">
+                <img src="assets/images/logo-mi-reforma-express-claro-optimized.png" alt="Mi Reforma Express" class="logo__mark logo-auto" width="720" height="483" data-logo-theme="dark" data-logo-light="assets/images/logoPbranco.png" data-logo-dark="assets/images/logo-mi-reforma-express-claro-optimized.png">
+            </a>
+
+            <nav class="nav" id="navMenu" aria-label="Navegación principal">
+                <button class="nav__close" id="navClose" type="button" aria-label="Cerrar menú">&times;</button>
+
+                <a href="index.html" class="nav__link">Inicio</a>
+                <a href="servicios.html" class="nav__link is-active">Servicios</a>
+                <a href="proyectos.html" class="nav__link">Proyectos</a>
+                <a href="sobre-nosotros.html" class="nav__link">Sobre Nosotros</a>
+                <a href="contacto.html" class="nav__link nav__link--mobile-cta btn btn--primary">Contacto</a>
+            </nav>
+
+            <div class="header__actions">
+                <a href="contacto.html" class="btn btn--outline-header btn--sm">Contacto</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+                <span class="menu-toggle__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+
+    <main>
+        <!-- HERO -->
+        <section class="section section--dark">
+            <div class="container page-hero">
+                <div class="reveal">
+                    <h1 class="hero__title" style="color: white;">Servicios de lujo y distinción</h1>
+                    <p class="hero__desc" style="color: var(--color-gray-400); max-width: 600px;">
+                        Soluciones integrales adaptadas a tus necesidades. Desde reformas completas hasta acabados especializados con los más altos estándares de calidad.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS PRINCIPALES -->
+        <section class="section section--light">
+            <div class="container">
+                <header class="section-header section-header--center reveal">
+                    <span class="section-header__eyebrow">Especialidades</span>
+                    <h2 class="section-header__title">Nuestros servicios</h2>
+                </header>
+
+                <div style="display: grid; gap: 3rem;">
+                    <!-- SERVICIO 1 -->
+                    <div class="reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                        <div>
+                            <img src="assets/images/services-detail-reforma-integral.webp" alt="Reforma integral" width="1400" height="933" style="border-radius: 12px; box-shadow: var(--shadow-lg);">
+                        </div>
+                        <div>
+                            <h3 style="font-size: 1.75rem; margin-bottom: 1rem;">Reformas Integrales</h3>
+                            <p style="color: var(--color-gray-600); margin-bottom: 1.5rem; font-size: 1.0625rem; line-height: 1.8;">
+                                Proyectos llave en mano con dirección arquitectónica incluida. Transformamos espacios completos con una visión integral que abarca desde estructuras hasta acabados finales.
+                            </p>
+                            <ul style="color: var(--color-gray-600); margin-bottom: 1.5rem;">
+                                <li style="margin-bottom: 0.75rem;">&#10003; Redistribución de espacios</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Instalaciones eléctricas e hidráulicas</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Pavimentos y revestimientos</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Carpintería personalizada</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Acabados de lujo</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SERVICIO 2 -->
+                    <div class="reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                        <div style="order: 2;">
+                            <img src="assets/images/services-detail-diseno-personalizado.webp" alt="Diseño personalizado" width="1400" height="933" style="border-radius: 12px; box-shadow: var(--shadow-lg);">
+                        </div>
+                        <div style="order: 1;">
+                            <h3 style="font-size: 1.75rem; margin-bottom: 1rem;">Diseño Personalizado</h3>
+                            <p style="color: var(--color-gray-600); margin-bottom: 1.5rem; font-size: 1.0625rem; line-height: 1.8;">
+                                Propuestas creativas exclusivas con renderizado 3D interactivo. Nuestro equipo de diseño crea espacios que reflejan tu personalidad y estilo.
+                            </p>
+                            <ul style="color: var(--color-gray-600); margin-bottom: 1.5rem;">
+                                <li style="margin-bottom: 0.75rem;">&#10003; Diseño arquitectónico 3D</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Selección de materiales</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Propuestas personalizadas</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Renderizados fotorrealistas</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Asesoramiento de diseño</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SERVICIO 3 -->
+                    <div class="reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                        <div>
+                            <img src="assets/images/services-detail-acabados-premium.webp" alt="Acabados premium" width="1400" height="933" style="border-radius: 12px; box-shadow: var(--shadow-lg);">
+                        </div>
+                        <div>
+                            <h3 style="font-size: 1.75rem; margin-bottom: 1rem;">Acabados Premium</h3>
+                            <p style="color: var(--color-gray-600); margin-bottom: 1.5rem; font-size: 1.0625rem; line-height: 1.8;">
+                                Selección de los mejores materiales y acabados internacionales. Desde pavimentos de lujo hasta revestimientos especializados, cada elemento elegido con precisión.
+                            </p>
+                            <ul style="color: var(--color-gray-600); margin-bottom: 1.5rem;">
+                                <li style="margin-bottom: 0.75rem;">&#10003; Pavimentos de mármol y piedra natural</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Revestimientos cerámicos premium</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Pintura y lacados especializados</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Carpintería artesanal a medida</li>
+                                <li style="margin-bottom: 0.75rem;">&#10003; Detalles decorativos exclusivos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS ADICIONALES -->
+        <section class="section">
+            <div class="container">
+                <header class="section-header section-header--center reveal">
+                    <span class="section-header__eyebrow">Servicios complementarios</span>
+                    <h2 class="section-header__title">Más soluciones para tu proyecto</h2>
+                </header>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-card__icon">&#128703;</div>
+                        <h3 class="service-card__title">Reformas de baños</h3>
+                        <p class="service-card__desc">Baños de spa con acabados lujosos y sistemas de última tecnología</p>
+                    </article>
+
+                    <article class="service-card reveal reveal--delay">
+                        <div class="service-card__icon">&#127859;</div>
+                        <h3 class="service-card__title">Reformas de cocinas</h3>
+                        <p class="service-card__desc">Cocinas profesionales con diseño gourmet e integración de electrodomésticos premium</p>
+                    </article>
+
+                    <article class="service-card reveal reveal--delay-2">
+                        <div class="service-card__icon">&#127968;</div>
+                        <h3 class="service-card__title">Tabiquería y albañilería</h3>
+                        <p class="service-card__desc">Redistribución de espacios con técnicas modernas y precisas</p>
+                    </article>
+
+                    <article class="service-card reveal reveal--delay-3">
+                        <div class="service-card__icon">&#128161;</div>
+                        <h3 class="service-card__title">Instalaciones eléctricas</h3>
+                        <p class="service-card__desc">Sistemas domóticos y soluciones de iluminación de última generación</p>
+                    </article>
+
+                    <article class="service-card reveal reveal--delay">
+                        <div class="service-card__icon">&#127777;</div>
+                        <h3 class="service-card__title">Climatización</h3>
+                        <p class="service-card__desc">Sistemas de temperatura y ventilación de bajo perfil y máxima eficiencia</p>
+                    </article>
+
+                    <article class="service-card reveal reveal--delay-2">
+                        <div class="service-card__icon">&#128295;</div>
+                        <h3 class="service-card__title">Mantenimiento</h3>
+                        <p class="service-card__desc">Servicios de mantenimiento y reparación especializada post-obra</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESO SERVICIO -->
+        <section class="section section--light">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-header__eyebrow">Cómo trabajamos</span>
+                    <h2 class="section-header__title">Tu proyecto paso a paso</h2>
+                </header>
+
+                <ol class="process-steps">
+                    <li class="process-step reveal">
+                        <span class="process-step__num">01</span>
+                        <h3 class="process-step__title">Consulta</h3>
+                        <p class="process-step__desc">Valoración inicial y análisis de necesidades</p>
+                    </li>
+                    <li class="process-step reveal reveal--delay">
+                        <span class="process-step__num">02</span>
+                        <h3 class="process-step__title">Propuesta</h3>
+                        <p class="process-step__desc">Diseño 3D y presupuesto detallado</p>
+                    </li>
+                    <li class="process-step reveal reveal--delay-2">
+                        <span class="process-step__num">03</span>
+                        <h3 class="process-step__title">Ejecución</h3>
+                        <p class="process-step__desc">Obra con control de calidad diario</p>
+                    </li>
+                    <li class="process-step reveal reveal--delay-3">
+                        <span class="process-step__num">04</span>
+                        <h3 class="process-step__title">Entrega</h3>
+                        <p class="process-step__desc">Proyecto completado con garantía</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="/index.html" class="logo logo--footer" aria-label="Inicio">
+                        <img src="assets/images/logo-mi-reforma-express-claro-optimized.png" alt="Mi Reforma Express" class="logo__mark logo-auto" width="720" height="483" data-logo-theme="dark" data-logo-light="assets/images/logoPbranco.png" data-logo-dark="assets/images/logo-mi-reforma-express-claro-optimized.png">
+                    </a>
+                    <p>Mi Reforma Express. Especialistas en reformas y construcción en Madrid con atención profesional en cada proyecto.</p>
+                    <div class="footer__socials">
+                        <a href="https://www.instagram.com/mireformaexpress?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Mi Reforma Express"><img src="assets/icons/instagram.svg" alt="" width="20" height="20" aria-hidden="true"></a>
+                    </div>
+                </div>
+
+                <nav class="footer__nav">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="/servicios.html">Reformas Integrales</a></li>
+                        <li><a href="/servicios.html">Diseño Personalizado</a></li>
+                        <li><a href="/servicios.html">Acabados Premium</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__nav">
+                    <h3>Empresa</h3>
+                    <ul>
+                        <li><a href="/sobre-nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="/proyectos.html">Proyectos</a></li>
+                        <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__contact">
+                    <h3>Contacto</h3>
+                    <a href="tel:+34667699682" class="btn btn--primary btn--sm" style="width: 100%; margin-bottom: 0.5rem;">
+                        <img src="assets/icons/phone.svg" alt="" width="16" height="16">
+                        Llamar
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=34667699682" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm" style="width: 100%;">
+                        <img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 Mi Reforma Express. Todos los derechos reservados.</p>
+                <div class="footer__legal">
+                    <a href="/aviso-legal.html">Aviso legal</a>
+                    <a href="/privacidad.html">Privacidad</a>
+                    <a href="/cookies.html">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
